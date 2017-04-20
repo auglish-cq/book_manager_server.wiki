@@ -1,6 +1,9 @@
 ## 研修用APIサーバドキュメント
 
 ※ `token required` -> headerに`Authentication=token`を含める
+
+***
+
 ### アカウントログイン
 
 *POST* `/login` 
