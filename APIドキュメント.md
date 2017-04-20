@@ -1,4 +1,4 @@
-## 研修用サーバAPIドキュメント
+## 研修用APIサーバドキュメント
 
 ※ `token required` -> headerに`Authentication=token`を含める
 ### アカウントログイン
