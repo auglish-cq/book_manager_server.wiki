@@ -108,9 +108,9 @@
 
 ```
 {
-  "request_token": "hogehoge",
-  "user_id": 1
+  "book_id": 1
 }
+
 ```
 
 ***
@@ -133,8 +133,7 @@
 
 ```
 {
-  "request_token": "hogehoge",
-  "user_id": 1
+  "book_id": 1
 }
 ```
 
