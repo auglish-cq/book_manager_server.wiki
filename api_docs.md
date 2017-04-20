@@ -85,29 +85,29 @@
   "result": [
     {
       "id": 1, 
-      "image_url": "", 
-      "name": "aws-ec2", 
+      "image_url": "url1", 
+      "name": "name1", 
       "price": 1980, 
       "purchase_date": "Mon, 10 Oct 2016 00:00:00 GMT"
     }, 
     {
       "id": 2, 
-      "image_url": "", 
-      "name": "\u306b\u307b\u3093\u3054", 
+      "image_url": "url2", 
+      "name": "name2", 
       "price": 4980, 
       "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
     }, 
     {
       "id": 3, 
-      "image_url": "", 
-      "name": "\u306b\u307b\u3093\u3054", 
+      "image_url": "url3", 
+      "name": "name3", 
       "price": 4980, 
       "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
     }, 
     {
       "id": 4, 
-      "image_url": "", 
-      "name": "\u306b\u307b\u3093\u3054", 
+      "image_url": "url4", 
+      "name": "name4", 
       "price": 4980, 
       "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
     }
