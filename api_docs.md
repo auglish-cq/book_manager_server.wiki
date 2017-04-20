@@ -27,7 +27,7 @@
 ***
 
 ### アカウント登録
-*POST* `/sign_up`
+*POST* `/signup`
 
 #### Parameters
 
