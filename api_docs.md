@@ -82,9 +82,38 @@
 
 ```
 {
-  "request_token": "hogehoge",
-  "user_id": 1
+  "result": [
+    {
+      "id": 1, 
+      "image_url": "", 
+      "name": "aws-ec2", 
+      "price": 1980, 
+      "purchase_date": "Mon, 10 Oct 2016 00:00:00 GMT"
+    }, 
+    {
+      "id": 2, 
+      "image_url": "", 
+      "name": "\u306b\u307b\u3093\u3054", 
+      "price": 4980, 
+      "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
+    }, 
+    {
+      "id": 3, 
+      "image_url": "", 
+      "name": "\u306b\u307b\u3093\u3054", 
+      "price": 4980, 
+      "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
+    }, 
+    {
+      "id": 4, 
+      "image_url": "", 
+      "name": "\u306b\u307b\u3093\u3054", 
+      "price": 4980, 
+      "purchase_date": "Tue, 11 Oct 2016 00:00:00 GMT"
+    }
+  ]
 }
+
 ```
 
 ***
