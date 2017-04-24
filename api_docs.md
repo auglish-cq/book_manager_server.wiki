@@ -1,6 +1,7 @@
 ## 研修用APIサーバドキュメント
 
 ※ `token required` -> headerに`Authentication=token`を含める
+
 ※ Bookのimage_urlを取得するときはplistを以下のようにしないと取得できない。
 ```
 <key>NSAppTransportSecurity</key>
