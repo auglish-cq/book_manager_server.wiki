@@ -157,7 +157,7 @@
 ### 書籍情報編集
 **token required**
 
-*PUT* `/books/:id`
+*PATCH* `/books/:id`
 
 #### Parameters
 
