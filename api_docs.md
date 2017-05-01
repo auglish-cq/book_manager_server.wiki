@@ -139,7 +139,7 @@
 |:-----------|------------:|:------------:|
 | name      |   String |     タイトル    |
 | price    |     Int |    価格  |
-| purchase_date    |     DateTime | 購入日        |
+| purchase_date    |     String | 購入日        |
 | image_data    |     String |    画像    |
 | user_id    |     Int |    ユーザID    |
 
@@ -165,7 +165,7 @@
 |:-----------|------------:|:------------:|
 | name      |   String |     タイトル    |
 | price    |     Int |    価格  |
-| purchase_date    |     DateTime | 購入日        |
+| purchase_date    |     String | 購入日        |
 | image_data    |     String |    画像    |
 
 ### Success Response
@@ -175,14 +175,3 @@
   "book_id": 1
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
