@@ -1,6 +1,6 @@
 ## 研修用APIサーバドキュメント
 
-※ `token required` -> headerに`Authentication=token`を含める
+※ `token required` -> headerに`Authorization=token`を含める
 
 ※ Bookのimage_urlを取得するときはplistを以下のようにしないと取得できない。
 ```
@@ -85,7 +85,7 @@
 
 | Field | Type | Description |
 |:-----------|------------:|:------------:|
-| page      |   Int |     ページング    |
+| page      |   String |     ページング (ex. 0-15)    |
 | user_id    |     Int |    ユーザID    |
 
 ### Success Response
