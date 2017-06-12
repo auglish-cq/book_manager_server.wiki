@@ -124,6 +124,10 @@
   ]
 }
 
+#### 備考
+- APIサーバのページングがうまく機能していない。汗 (FIXする予定: https://github.com/auglish-cq/book_manager_server/issues/8)
+- `page: 0-100` くらいで送ると取得はできる。
+
 ```
 
 ***
@@ -152,6 +156,9 @@
 
 ```
 
+#### 備考
+- `purchase_date` は `yyyy-mm-dd` の形式で送る必要がある
+
 ***
 
 ### 書籍情報編集
@@ -175,3 +182,6 @@
   "book_id": 1
 }
 ```
+#### 備考
+
+- `purchase_date` は `yyyy-mm-dd` の形式で送る必要がある
