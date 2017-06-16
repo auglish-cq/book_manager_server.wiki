@@ -2,8 +2,8 @@
 
 ## テーブル
 
-- books
-- users
+- books : 書籍情報
+- users : ユーザ情報
 
 ### books
 
